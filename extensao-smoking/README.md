@@ -24,15 +24,17 @@ que já está aberta no navegador.
 
 ### Celular (Android)
 
-O Chrome do Android **não** instala extensões. Use um destes navegadores, que instalam:
-**Microsoft Edge**, **Lemur Browser**, **Quetta** ou **Vivaldi** (versão recente).
+O Chrome do Android **não** instala extensões. Use o **Microsoft Edge** (o principal), ou como
+alternativa o **Lemur Browser**, o **Quetta** ou o **Vivaldi** (versão recente).
 
 1. Baixe o arquivo `extensao-smoking.zip` e descompacte numa pasta.
 2. No navegador escolhido, abra a página de extensões e ligue o **Modo do desenvolvedor**.
 3. Escolha **Carregar sem compactação** (ou "Load unpacked") e aponte para a pasta.
 
-> **iPhone:** o iOS não deixa instalar esse tipo de extensão. Faça pelo computador e cole o
-> cookie no painel, ou peça ajuda no nosso Discord.
+> **iPhone / iPad:** provavelmente **não funciona**. O iOS bloqueia a API de cookies que a extensão
+> usa, e o único navegador com extensões (Orion, da Kagi) instala só pela loja do Chrome, onde a nossa
+> não está publicada. No iPhone, pegue o cookie **pelo computador** e cole no painel (ou peça ajuda no
+> nosso Discord).
 
 ### Computador (Chrome, Edge, Brave)
 
