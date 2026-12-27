@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "Smoking Delivery - Cookie",
+  "version": "1.0.0",
+  "description": "Copia o cookie da conta do Roblox e sai sem derrubá-lo, para adicionar a conta no Smoking Delivery. Ajuda quem usa o celular.",
+  "default_locale": "pt_BR",
+  "permissions": ["cookies"],
+  "host_permissions": ["*://*.roblox.com/*"],
+  "action": {
+    "default_title": "Smoking Delivery - Cookie",
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icones/icon16.png",
+      "48": "icones/icon48.png",
+      "128": "icones/icon128.png"
+    }
+  },
+  "icons": {
+    "16": "icones/icon16.png",
+    "48": "icones/icon48.png",
+    "128": "icones/icon128.png"
+  }
+}

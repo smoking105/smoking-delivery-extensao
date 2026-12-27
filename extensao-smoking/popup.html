@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="popup.css" />
+  <title>Smoking Delivery - Cookie</title>
+</head>
+<body>
+  <header class="topo">
+    <span class="marca-ico" aria-hidden="true">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M21 3 10 14" />
+        <path d="M21 3 14.5 21l-4.5-7-7-4.5L21 3z" />
+      </svg>
+    </span>
+    <div class="marca-txt">
+      <b>Smoking Delivery</b>
+      <small>Cookie da conta</small>
+    </div>
+  </header>
+
+  <section id="conta" class="conta" hidden>
+    <img id="conta-foto" class="conta-foto" alt="" />
+    <div class="conta-info">
+      <b id="conta-nome">-</b>
+      <span id="conta-id" class="muted"></span>
+    </div>
+  </section>
+
+  <p id="aviso" class="aviso" role="status"></p>
+
+  <div class="botoes">
+    <button id="copiar" class="btn" type="button" disabled>Copiar cookie</button>
+    <button id="painel" class="btn secundario" type="button">Abrir o painel para colar</button>
+    <button id="sair" class="btn perigo" type="button" disabled>Sair com segurança</button>
+  </div>
+
+  <div id="manual" class="manual" hidden>
+    <label for="manual-campo">Copie o cookie à mão (segure para selecionar):</label>
+    <textarea id="manual-campo" class="mono" readonly rows="3"></textarea>
+  </div>
+
+  <p class="rodape">
+    <b>Sair com segurança</b> só desconecta este navegador: o cookie continua valendo no site.
+    Nunca use o <b>Sair</b> do próprio Roblox: ele derruba o cookie.
+  </p>
+
+  <script src="popup.js"></script>
+</body>
+</html>

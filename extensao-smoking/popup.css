@@ -1,0 +1,75 @@
+:root {
+  --bg: #0a060e;
+  --panel: #120e19;
+  --panel-2: #1a1523;
+  --border: #2a2433;
+  --text: #f6f4f9;
+  --muted: #a69db3;
+  --accent: #a855f7;
+  --grad-btn: linear-gradient(135deg, #8b5cf6 0%, #a855f7 55%, #d946ef 100%);
+  --green: #35c48a;
+  --red: #ef5a6f;
+}
+
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+
+body {
+  margin: 0 auto;
+  min-width: 320px;
+  max-width: 420px;
+  padding: 16px;
+  background: var(--bg);
+  color: var(--text);
+  font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+  line-height: 1.5;
+}
+
+.topo { display: flex; align-items: center; gap: 10px; margin-bottom: 14px; }
+.marca-ico {
+  display: grid; place-items: center; width: 38px; height: 38px; flex-shrink: 0;
+  border-radius: 11px; color: #fff; background: var(--grad-btn);
+  box-shadow: 0 8px 20px -8px rgba(168, 54, 234, .7);
+}
+.marca-ico svg { width: 18px; height: 18px; }
+.marca-txt { display: flex; flex-direction: column; line-height: 1.2; }
+.marca-txt b { font-size: 15px; }
+.marca-txt small { font-size: 10px; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); }
+
+.conta {
+  display: flex; align-items: center; gap: 10px; margin-bottom: 12px;
+  padding: 10px; border: 1px solid var(--border); border-radius: 12px; background: var(--panel);
+}
+.conta-foto { width: 40px; height: 40px; border-radius: 10px; background: var(--panel-2); object-fit: cover; }
+.conta-info { display: flex; flex-direction: column; min-width: 0; }
+.conta-info b { font-size: 14px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.muted { color: var(--muted); font-size: 12px; }
+
+.aviso { margin: 0 0 12px; font-size: 13px; min-height: 18px; color: var(--muted); }
+.aviso.ok { color: var(--green); }
+.aviso.erro { color: var(--red); }
+
+.botoes { display: flex; flex-direction: column; gap: 8px; }
+.btn {
+  width: 100%; min-height: 44px; padding: 0 14px; border: 0; border-radius: 10px; cursor: pointer;
+  font-size: 14px; font-weight: 600; color: #fff; background: var(--grad-btn);
+}
+.btn:hover { filter: brightness(1.08); }
+.btn:disabled { opacity: .45; cursor: not-allowed; filter: none; }
+.btn.secundario { background: var(--panel-2); border: 1px solid var(--border); }
+.btn.perigo { background: transparent; border: 1px solid rgba(239, 90, 111, .5); color: var(--red); }
+.btn.perigo:hover { background: rgba(239, 90, 111, .1); filter: none; }
+.btn.perigo.armado { background: var(--red); color: #fff; border-color: var(--red); }
+
+.manual { margin-top: 12px; }
+.manual label { display: block; font-size: 12px; color: var(--muted); margin-bottom: 6px; }
+.mono {
+  width: 100%; resize: vertical; padding: 8px; border-radius: 8px; border: 1px solid var(--border);
+  background: var(--panel); color: var(--text); font-family: ui-monospace, Menlo, monospace; font-size: 11px;
+}
+
+.rodape {
+  margin: 14px 0 0; padding-top: 12px; border-top: 1px solid var(--border);
+  font-size: 11px; color: var(--muted);
+}
+.rodape b { color: var(--text); }
